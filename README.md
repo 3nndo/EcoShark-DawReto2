@@ -6,7 +6,7 @@ Habran 2 ramas, main y otra para evitar romper la rama main (proyecto adri).
 .gitingore incluido
  
 Postdata: 
-- Que es un json
+- Quien es json
 - Claude sabe mis api keys
 
 

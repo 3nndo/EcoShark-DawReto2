@@ -1,0 +1,11 @@
+# Ignorar todo
+/*
+
+# Conservar el .gitignore
+!/.gitignore
+
+# Conservar únicamente src y su contenido
+!/AplicacionWeb/
+/AplicacionWeb/*
+!/AplicacionWeb/src/
+!/AplicacionWeb/src/**
